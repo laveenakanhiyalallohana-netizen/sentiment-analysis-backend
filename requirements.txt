@@ -8,3 +8,5 @@ tensorflow
 transformers
 torch
 huggingface_hub
+gradio>=4.0
+spaces
