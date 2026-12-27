@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+joblib
+scikit-learn
+numpy
+pandas
+tensorflow
+transformers
+torch
+huggingface_hub
